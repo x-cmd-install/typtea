@@ -28,7 +28,7 @@
   binname: typtea
   visiblename: games/typtea
   version: 0.1.6
-  origversion: 0.1.6_19
+  origversion: 0.1.6_20
   status: newest
   summary: Minimal terminal-based typing speed test
   maintainers:
@@ -61,6 +61,17 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: typtea
+  visiblename: typtea
+  version: 0.1.6
+  origversion: null
+  status: newest
+  summary: Terminal-based typing speed test with multi-language support
+  maintainers:
+    - ashishkumar901336@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: typtea
   visiblename: typtea
   version: 0.1.6
